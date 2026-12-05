@@ -9,9 +9,9 @@
 
 ---
 
-### \uD83D\uDE80 Powered by [DrillCheck](https://drillcheck.app)
+### Powered by [DrillCheck](https://drillcheck.app)
 설치 없이 브라우저에서 **Linux · Conda · Git · Team PR**을 직접 실습하고, 3분 기술 진단과 실전 개발자 훈련을 경험해 보세요.
 
-- \uD83E\uDDEA **Terminal & Git Lab**: https://drillcheck.app/terminal-lab/notebook
-- ✅ **3분 기술 진단 (Check)**: https://drillcheck.app/check
-- \uD83C\uDF10 **DrillCheck 홈**: https://drillcheck.app
+- **Terminal & Git Lab**: https://drillcheck.app/terminal-lab/notebook
+- **3분 기술 진단 (Check)**: https://drillcheck.app/check
+- **DrillCheck 홈**: https://drillcheck.app
